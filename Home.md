@@ -2,6 +2,6 @@ Welcome to the GRUPO23-2025-PROYINF wiki!
 # Wiki Grupo 23
 Los elementos del trabajo son los siguientes
 
-Objetivos y criterios de éxito\n
-Actores relevantes y Diagrama de contexto\n
-Modelo de dominio\n
+Objetivos y criterios de éxito
+Actores relevantes y Diagrama de contexto
+Modelo de dominio
