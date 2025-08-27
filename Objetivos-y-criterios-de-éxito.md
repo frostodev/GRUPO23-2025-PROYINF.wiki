@@ -1,3 +1,3 @@
 probando
-1. Obtener API
-2. Teluca
+1. Investigar al Cliente
+2. Investigar APIs
