@@ -1,12 +1,13 @@
 # Objetivos
 ## Objetivos Principales/Esenciales
-1. Simulador
-2. Solicitud
-3. Evaluación de Riesgo
-4. Firma de Documentos
-5. Activación
-6. Desembolso
-7. Cobranza
+1. Comprobar la identidad con API de registro civil.
+2. Simulador
+3. Solicitud
+4. Evaluación de Riesgo
+5. Firma de Documentos
+6. Activación
+7. Desembolso
+8. Cobranza
 9. Pago en Cuotas
 ## Objetivos Segundarios
 1. Investigar a nuestro cliente, investigar a la persona.
