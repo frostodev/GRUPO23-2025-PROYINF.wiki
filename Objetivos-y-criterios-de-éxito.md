@@ -1,22 +1,18 @@
 # Objetivos
 ## Objetivos Principales/Esenciales
-1. Comprobar la identidad con API de registro civil.
-2. Simulador
-3. Solicitud
-4. Evaluación de Riesgo
-5. Firma de Documentos
-6. Activación
-7. Desembolso
-8. Cobranza
-9. Pago en Cuotas
+- **Digitalizar el flujo completo de préstamos de consumo**, incorporando:
+  - Comprobación de identidad con API del Registro Civil.
+  - Simulación y envío de solicitudes de crédito.
+  - Evaluación de riesgo automática con reglas y scoring.
+  - Firma electrónica de documentos.
+  - Activación y desembolso en línea.
+  - Gestión de cobranza y pagos en cuotas a través de canales digitales.
 
 ## Objetivos Secundarios
-1. Investigar a nuestro cliente, investigar a la persona.
-2. Investigar APIs de terceros (Transbank, OnePay).
-3. Framework, plataforma.
-4. Simulación de Préstamo Bonita, de EEUU.
-5. Investigar OCR.
-6. Matemática Financiera, para el calculo de prestamos y riesgo.
+- Investigar y evaluar al cliente mediante antecedentes externos y APIs de terceros (Transbank, OnePay, etc).
+- Analizar e implementar frameworks y plataformas adecuadas para el sistema.
+- Estudiar casos de referencia internacionales (ej. Bonita, EEUU).
+- Incorporar tecnologías complementarias como **OCR** para documentos y **matemática financiera** para el cálculo de préstamos y riesgo.
 
 ## Criterios de Éxito
 **Cliente**:
