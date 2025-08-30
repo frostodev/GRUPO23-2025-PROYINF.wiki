@@ -31,9 +31,9 @@
 **Solicitud**:
 - El cliente puede ver una simulacion sobre el posible credito pre aprobado y enviar una solicitud que tendra que tener 3 estados (pendiente, aceptado, rechazado).
 
-Préstamo:
+**Préstamo**:
 - Se realizan correctamente desembolsos.
 
-Pago:
+**Pago**:
 - Se registran con éxito los pagos realizados, con monto y fecha, y en caso de corresponder se cobra atraso.
 - Se genera historial crediticio.
