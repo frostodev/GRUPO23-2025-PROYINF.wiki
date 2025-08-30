@@ -18,3 +18,22 @@
 6. Matemática Financiera, para el calculo de prestamos y riesgo.
 
 # Criterios de Éxito
+**Cliente**:
+- Comprobacion de identidad.
+- Funcionamiento de Cuenta.
+
+**Evaluación**:
+- Sistema calificador de riesgo funcionando.
+
+**Historial Crediticio**:
+- Tiene registro de prestamos (si fueron pagados o no), pago realizado por otros bancos y que se acumulen registros actuales.
+
+**Solicitud**:
+- El cliente puede ver una simulacion sobre el posible credito pre aprobado y enviar una solicitud que tendra que tener 3 estados (pendiente, aceptado, rechazado).
+
+Préstamo:
+- Se realizan correctamente desembolsos.
+
+Pago:
+- Se registran con éxito los pagos realizados, con monto y fecha, y en caso de corresponder se cobra atraso.
+- Se genera historial crediticio.
