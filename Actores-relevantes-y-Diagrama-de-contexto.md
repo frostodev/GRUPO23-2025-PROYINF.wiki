@@ -3,8 +3,8 @@ Al discutir con nuestro equipo, llegamos a la conclusión que estos son los acto
 * Cliente
 * Banco
 * Sistema
-* API's de autenticación (Ministerio)
-* API's de pagos/transferencias
+* Sistema de autenticación (Ministerio)
+* Sistema de pagos/transferencias
 * Gestor
 # Diagrama de contexto
 Tomando en cuenta los actores relevantes que logramos reconocer, se creo un diagrama de contexto sobre del proyecto.
