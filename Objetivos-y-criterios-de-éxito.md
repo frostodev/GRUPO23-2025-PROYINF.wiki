@@ -20,17 +20,17 @@
 
 ## Criterios de Éxito
 **Cliente**:
-- Comprobacion de identidad.
+- Comprobación de identidad.
 - Funcionamiento de Cuenta.
 
 **Evaluación**:
 - Sistema calificador de riesgo funcionando.
 
 **Historial Crediticio**:
-- Tiene registro de prestamos (si fueron pagados o no), pago realizado por otros bancos y que se acumulen registros actuales.
+- Tiene registro de préstamos (si fueron pagados o no), pago realizado por otros bancos y que se acumulen registros actuales.
 
 **Solicitud**:
-- El cliente puede ver una simulacion sobre el posible credito pre aprobado y enviar una solicitud que tendra que tener 3 estados (pendiente, aceptado, rechazado).
+- El cliente puede ver una simulación sobre el posible crédito pre aprobado y enviar una solicitud que tendra que tener 3 estados (pendiente, aceptado, rechazado).
 
 **Préstamo**:
 - Se realizan correctamente desembolsos.
