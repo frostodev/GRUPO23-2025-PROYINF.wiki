@@ -9,7 +9,8 @@
 7. Desembolso
 8. Cobranza
 9. Pago en Cuotas
-## Objetivos Segundarios
+
+## Objetivos Secundarios
 1. Investigar a nuestro cliente, investigar a la persona.
 2. Investigar APIs de terceros (Transbank, OnePay).
 3. Framework, plataforma.
