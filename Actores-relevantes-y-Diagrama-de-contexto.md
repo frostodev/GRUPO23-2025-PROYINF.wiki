@@ -3,7 +3,7 @@ Al discutir con nuestro equipo, llegamos a la conclusión que estos son los acto
 * Cliente
 * Banco
 * Sistema
-* Sistema de autenticación (Ministerio)
+* Sistema de autenticación
 * Sistema de pagos/transferencias
 * Gestor
 # Diagrama de contexto
