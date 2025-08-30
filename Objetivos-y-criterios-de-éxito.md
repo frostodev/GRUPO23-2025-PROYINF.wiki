@@ -18,7 +18,7 @@
 5. Investigar OCR.
 6. Matemática Financiera, para el calculo de prestamos y riesgo.
 
-# Criterios de Éxito
+## Criterios de Éxito
 **Cliente**:
 - Comprobacion de identidad.
 - Funcionamiento de Cuenta.
