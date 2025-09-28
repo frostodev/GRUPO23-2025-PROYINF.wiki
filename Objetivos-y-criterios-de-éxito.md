@@ -1,12 +1,11 @@
 # Objetivos
-## Objetivos Principales/Esenciales
-- **Digitalizar el flujo completo de préstamos de consumo**, incorporando:
-  - Comprobación de identidad con API del Registro Civil.
-  - Simulación y envío de solicitudes de crédito.
-  - Evaluación de riesgo automática con reglas y scoring.
-  - Firma electrónica de documentos.
-  - Activación y desembolso en línea.
-  - Gestión de cobranza y pagos en cuotas a través de canales digitales.
+Implementaremos una plataforma digital integral de préstamos de consumo que agilice y facilite el proceso de prestación de créditos desde la solicitud hasta el cobro final.
+## Objetivos Principales
+- Digitalizar integralmente el proceso de préstamos de consumo, desde la solicitud hasta el pago final.
+- Garantizar seguridad y confiabilidad en la identificación y validación de clientes.
+- Optimizar la evaluación de riesgo crediticio mediante reglas automáticas y modelos de scoring.
+- Asegurar la trazabilidad y legalidad del proceso, incorporando firma electrónica y registro digital de operaciones.
+- Facilitar la gestión completa del ciclo de vida del préstamo (solicitud, desembolso, pagos y cobranza) a través de canales digitales.
 
 ## Objetivos Secundarios
 - Investigar y evaluar al cliente mediante antecedentes externos y APIs de terceros (Transbank, OnePay, etc).
@@ -15,7 +14,7 @@
 - Incorporar tecnologías complementarias como **OCR** para documentos y **matemática financiera** para el cálculo de préstamos y riesgo.
 
 ## Criterios de Éxito
-**Cliente**:
+**Para el Cliente**:
 - Comprobación de identidad.
 - Funcionamiento de Cuenta.
 
