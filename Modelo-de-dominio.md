@@ -1,5 +1,6 @@
 
-<img width="1698" height="1057" alt="mdominio" src="https://github.com/user-attachments/assets/597cfe9d-a06c-4657-aa88-d6618b139c8f" />
+
+<img width="857" height="622" alt="dominio" src="https://github.com/user-attachments/assets/e5676f28-a653-4500-8560-a774dc215ff9" />
 
 Nuestro modelo se puede resumir de esta forma:
 - Un **cliente** tiene una **evaluación** (sueldo y riesgo) y un **historial crediticio**.
