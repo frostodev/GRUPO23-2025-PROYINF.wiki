@@ -1,6 +1,5 @@
 # Uso de APIs en el Prototipo
 Autenticación y cookies
------------------------
 - La aplicación usa `express-session` y cookies para mantener sesión.  
 - En el navegador el frontend ya incluye `credentials: 'include'` en los fetch.  
 - Si pruebas con curl usa `-c cookies.txt` para guardar cookies en el login y `-b cookies.txt` para reusarlas en llamadas autenticadas.
