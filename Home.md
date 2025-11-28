@@ -8,5 +8,5 @@ Los elementos del trabajo son los siguientes:
 * [Diagramas de Secuencias](Diagramas-de-Secuencias)
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Servicios](Servicios)
-* [Resultados finales](Resultados finales)
+* [Resultados finales](Resultados-finales)
 
