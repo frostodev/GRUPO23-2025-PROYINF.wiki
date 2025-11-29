@@ -6,13 +6,11 @@ Para ello en un inicio se tuvo como idea utilizar appis externas tales como webp
 Ahora, si bien no podemos decir que el proyecto esta listo y es un total éxito, si creemos que esta bien encaminado, debido a que la página permite la creación de usuarios, simulación de créditos y solicitudes.
 [matriz trabajo.xlsx](https://github.com/user-attachments/files/23830831/matriz.trabajo.xlsx)
 
-| ID | Historia de usuario | Criterios de aceptación | Estado | Comentarios |
-| :--- | :--- | :--- | :--- | :--- |
-| **HU1:** | Evaluacion de riesgo | cuenta el sueldo del cliente - Despues de cierto porcentaje de riesgo se rechaza automaticamente | Aprobado | |
-| **HU2:** | Simulacion | La simulación incluye, cantidad a prestar, cuotas, plazos, intereses - La simulación muestra cuánto se terminará pagando | Aprobado | |
-| **HU3:** | prestamos | La solicitud tiene que pedir subida de documentos - Se debe validar reglas de admisibilidad de negocios establecidas por la institución - El tipo de firma digital tiene que ser legalizada - Se deberá hacer uso de webpay para el pago | En proceso | En esta HU puntualmente se presentaron los inconvenientes detallados previamente |
-| **HU4:** | Activacion de pago | El sistema de desembolso debe ser autonomo - Ejecutivos deben poder realizar seguimiento de los préstamos | En proceso | |
-| **HU5:** | Cobranza | Los avisos deben orientar al cliente para que pueda pagar a través de todas las opciones disponibles - Los avisos pueden ser a través de cualquier canal digital disponible (web, app, WhatsApp, mail, etc.) | En proceso | |
-| **HU6:** | Historial de pagos | Existe un historial de pagos - Muestra los pagos faltantes incluyendo caracteristicas | En proceso | |
-| **HU7:** | Registro de simulacion | Existe un historial de simulaciones - Puede solicitar prestamos desde esa seccion | Aprobado | |
-| **HU8:** | Notificacion de pago | El sistema indica si un pago fue exitoso - Le deja ver el historial de pagos - Muestra un fono de contacto | En proceso | |
+| Funcionalidad Principal | HU Asociada | Estado | Archivos / Evidencia (Implementación) |
+| :--- | :---: | :---: | :--- |
+| **Autenticación y Registro** | **HU6** | ✅ Finalizado | `backend/controlador/autentificacion.js` <br> `backend/controlador/registrar.js` <br> `frontend/vista/registrar.html` |
+| **Simulación de Crédito** | **HU2** | ✅ Finalizado | `backend/controlador/solicitudes.js` *(func: cotizar)* <br> `frontend/vista/simulador.html` |
+| **Evaluación de Riesgo (Motor de Reglas)** | **HU1** | ✅ Finalizado | `backend/controlador/solicitudes.js` *(func: riesgoDesdeCarga)* <br> `backend/modelo/Evaluacion.js` |
+| **Registro de Solicitud desde Simulación** | **HU7** | ✅ Finalizado | `backend/controlador/solicitudes.js` *(func: crearDesdeSimulacion)* <br> `backend/modelo/Solicitud.js` |
+| **Firma Digital (OTP) y Desembolso** | **HU3, HU4** | 🔄 Parcial | `backend/controlador/firma.js` *(Generación y validación OTP)* <br> `frontend/vista/firma.html` |
+| **Gestión de Pagos y Cobranza** | **HU5, HU8** | 🚧 En proceso | `backend/modelo/Pago.js` *(Modelo definido, lógica pendiente)* |
