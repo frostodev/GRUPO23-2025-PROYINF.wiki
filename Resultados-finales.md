@@ -9,13 +9,10 @@ Sí, consideramos que el proyecto fue exitoso. Aunque no es un producto que un b
 
 La página hace todo lo que prometimos:
 
-Registra usuarios.
-
-Simula créditos calculando cuotas reales.
-
-Evalúa el riesgo del cliente automáticamente.
-
-Permite firmar y aprobar la solicitud.
+* Registra usuarios.
+* Simula créditos calculando cuotas reales.
+* Evalúa el riesgo del cliente automáticamente.
+* Permite firmar y aprobar la solicitud.
 
 Creemos que está bien encaminado porque la lógica detrás de los préstamos es correcta y el flujo se cumple de principio a fin. Es el esqueleto del proyecto.
 
