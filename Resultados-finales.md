@@ -4,4 +4,5 @@ En un inicio se planteó como proyecto la creación de una pagina web la cual pe
 
 Para ello en un inicio se tuvo como idea utilizar appis externas tales como webpay o autenticador de clave única, estas ideas terminaron siendo descartadas debido a que no eran de fácil acceso.  Por esto se propuso utilizar una autenticación local a modo de mostrar la idea inicial de funcionamiento.
 Ahora, si bien no podemos decir que el proyecto esta listo y es un total éxito, si creemos que esta bien encaminado, debido a que la página permite la creación de usuarios, simulación de créditos y solicitudes.
+[matriz trabajo.xlsx](https://github.com/user-attachments/files/23830831/matriz.trabajo.xlsx)
 
